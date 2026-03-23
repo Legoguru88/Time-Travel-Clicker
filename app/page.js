@@ -226,7 +226,7 @@ export default function Home() {
         >
           <img
             className="click-icon"
-            src="/notebook.png"
+            src="/Notebook.png"
             alt="Notebook"
             width={240}
             height={240}
